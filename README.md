@@ -77,3 +77,7 @@ The original interactive homepage remains intact. Two additional, self-contained
 Both are linked from the site header, profile and footer and included in `public/sitemap.xml`. The public Archis case study is available at `/projects/archis/`; the interactive homepage remains the main project index.
 
 For verification and search performance, see [SEARCH_VISIBILITY.md](SEARCH_VISIBILITY.md). This change does not add analytics tracking or claim access to personal Google Search Console data.
+
+## Interaction inspiration
+
+The original CSS skill-keyboard index is inspired by [Naresh Khatri’s interactive 3D portfolio](https://github.com/Naresh-Khatri/3d-portfolio) and the explicit skills/evidence structure of [developerFolio](https://github.com/saadpasta/developerFolio). It uses native buttons, a collapsible drawer, original local styling and curated evidence links. No template code, 3D assets, tracking, realtime service or new dependency was imported.
