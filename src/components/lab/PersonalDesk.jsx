@@ -54,8 +54,8 @@ function MiniCalendar() {
 export default function PersonalDesk({ onToggleDoodle, doodleActive }) {
   const [open, setOpen] = useState(false);
   const [tasks, setTasks] = useState(() => load(TASK_KEY, [
-    { id: "q", text: "Quests: next beta build", done: false },
-    { id: "m", text: "Mocap: clean validation run", done: false },
+    { id: "q", text: "Wild Realm: next release check", done: false },
+    { id: "m", text: "MoCap: supervised validation run", done: false },
     { id: "c", text: "CyberBio: canonical experiment pass", done: false },
     { id: "a", text: "Archis: test the prototype with a real plan", done: false },
   ]));
@@ -63,7 +63,7 @@ export default function PersonalDesk({ onToggleDoodle, doodleActive }) {
     try { return localStorage.getItem(NOTE_KEY) || ""; } catch { return ""; }
   });
   const [projects, setProjects] = useState(() => load(PROJECT_KEY, {
-    Quests: "shipping",
+    "Wild Realm": "shipping",
     Mocap: "research",
     CyberBio: "cleanup",
     Archis: "building",
