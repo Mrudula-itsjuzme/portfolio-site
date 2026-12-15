@@ -22,6 +22,7 @@ import LabHeader from "./LabHeader";
 import EssayModal from "./EssayModal";
 import DoodleCanvas from "./DoodleCanvas";
 import PersonalDesk from "./PersonalDesk";
+import SkillKeyboard from "./SkillKeyboard";
 import MovableScrap from "./MovableScrap";
 import InteractionDock from "./InteractionDock";
 import GlobalStickyNotes, { makeGlobalNote } from "./GlobalStickyNotes";
@@ -628,6 +629,8 @@ const [toastMsg, setToastMsg] = useState("");
             </div>
 
           </details>
+
+          <SkillKeyboard soundEnabled={soundEnabled} />
 
           {/* ---------------- featured work ---------------- */}
           <section className="lab-section" id="work" aria-label="featured work">
