@@ -1,31 +1,16 @@
 import { useState } from "react";
 
-const books = [
-  ["IEEE ACCESS","2025","Smart grid intrusion detection","First author · published","https://doi.org/10.1109/ACCESS.2025.3590151","forest"],
-  ["ECM:X","2025","Photovoltaic fault detection","Co-author · published","https://doi.org/10.1016/j.ecmx.2025.101293","clay"],
-  ["THE DAFFODILS","2025","On Artificial Intelligence, Poetry, and Human Creativity","Published literary essay","#words","butter"],
-  ["XX","2023","XX: Story from Foetus to Foeticide","Anthology · ISBN 978-93-5605-245-1","#words","pink"],
-  ["IDCIoT","2027","Edge acoustic anomaly detection","Accepted · publication pending","/research.html#accepted","sage"],
-];
-const milestones = [
-  ["2023","Published anthology","XX: Story from Foetus to Foeticide","#words"],
-  ["2025","First-author IEEE Access paper","Smart-grid intrusion detection",books[0][4]],
-  ["2025","Co-authored journal paper","Photovoltaic fault diagnosis",books[1][4]],
-  ["SEP 2026","IDCIoT acceptance","Publication pending",books[4][4]],
-  ["OCT 2026","Hacktoberfest Hack Day","Co-organized through INIT Club","#research"],
-];
 const poses = [
   ["contact",[-19,30,-34,58],[16,29,32,50],12],
   ["mid-stance",[-5,35,-7,64],[21,24,3,43],5],
   ["toe-off",[18,30,34,49],[-16,30,-34,57],-12],
   ["swing",[-20,22,-2,43],[7,34,10,64],-5],
 ];
-function ArchisMiniature() {
+export function ArchisMiniature() {
   const [wide,setWide]=useState(false);
   const w=wide?100:70;
   return <article className="desk-exhibit-card">
     <div className="desk-exhibit-kicker">01 / ARCHIS · ILLUSTRATIVE</div>
-    <h3>A space that can change.</h3>
     <div className="desk-exhibit-model">
       <svg viewBox="0 0 290 160" role="img" aria-label={wide?"Isometric plan with widened highlighted room":"Isometric plan with original highlighted room"}>
         <g transform="translate(127 22) matrix(1 .43 -1 .43 0 0)" stroke="#435643" strokeWidth="2" strokeLinejoin="round">
@@ -45,16 +30,15 @@ function ArchisMiniature() {
       <button type="button" aria-pressed={!wide} onClick={()=>setWide(false)}>original</button>
       <button type="button" aria-pressed={wide} onClick={()=>setWide(true)}>widen room</button>
     </div>
-    <p aria-live="polite">{wide?"A proposed footprint changes the shared plan.":"The original plan remains a separate state."} This simplified model is not a CAD solver.</p>
+    <p aria-live="polite">{wide?"A proposed footprint changes the shared plan.":"The original plan remains a separate state."} Illustration, not a CAD solver.</p>
     <a href="/projects/archis/">Open revision case study ↗</a>
   </article>;
 }
-function GaitMiniature() {
+export function GaitMiniature() {
   const [step,setStep]=useState(0);
   const [name,left,right,arm]=poses[step];
   return <article className="desk-exhibit-card">
     <div className="desk-exhibit-kicker">02 / MOCAP STUDIO · ILLUSTRATIVE</div>
-    <h3>Movement, frame by frame.</h3>
     <div className="desk-exhibit-model">
       <svg viewBox="0 0 290 160" role="img" aria-label={"Illustrative skeleton at "+name}>
         <g stroke="#98a58c" strokeDasharray="4 5" fill="none"><path d="M25 145H265 M25 112H265 M25 79H265 M25 46H265 M72 22V145 M145 22V145 M218 22V145"/></g>
@@ -68,28 +52,7 @@ function GaitMiniature() {
       </svg>
     </div>
     <div className="desk-exhibit-controls" role="group" aria-label="Illustrative gait phase">{poses.map((p,i)=><button type="button" key={p[0]} aria-pressed={i===step} onClick={()=>setStep(i)}>{p[0]}</button>)}</div>
-    <p>Four schematic poses. No patient data, measured angles or clinical claims are represented.</p>
+    <p>Illustrative poses, not measured gait data.</p>
     <a href="/profile.html#projects">Explore MoCap research ↗</a>
   </article>;
-}
-export default function DeskExhibits() {
-  const [book,setBook]=useState(0);
-  const [secret,setSecret]=useState(false);
-  return <section className="lab-section desk-exhibits" id="exhibits" aria-labelledby="desk-exhibit-heading">
-    <span className="lab-kicker">objects on the desk</span>
-    <h2 className="lab-h2" id="desk-exhibit-heading">Small things, <span className="accent">big questions.</span></h2>
-    <p className="desk-exhibit-intro">Open a model, test a tiny idea, or pull a publication from the shelf.</p>
-    <div className="desk-exhibit-pair"><ArchisMiniature/><GaitMiniature/></div>
-    <div className="desk-exhibit-library">
-      <div className="desk-exhibit-kicker">03 / THE READING SHELF</div>
-      <h3>Things that made it to print.</h3><small>And one accepted paper, clearly labelled.</small>
-      <div className="desk-exhibit-shelf" role="group" aria-label="Select publication">
-        {books.map((b,i)=><button type="button" key={b[0]} className={"desk-book desk-book-"+b[5]} aria-pressed={book===i} aria-label={b[2]} onClick={()=>setBook(i)}><span>{b[0]}</span><small>{b[1]}</small></button>)}
-        <button type="button" className="desk-book desk-book-secret" aria-label="Open unlabelled notebook" aria-expanded={secret} onClick={()=>setSecret(v=>!v)}><span aria-hidden="true">✳</span><small>notes</small></button>
-      </div>
-      <div className="desk-book-detail"><div aria-live="polite"><div className="desk-exhibit-kicker">{books[book][3]}</div><h4>{books[book][2]}</h4></div><a href={books[book][4]}>Read / verify ↗</a></div>
-      {secret&&<p className="desk-book-secret-note" role="status">You found the unlabelled notebook. Some ideas need a little more time before they become things.</p>}
-    </div>
-    <details className="desk-exhibit-timeline"><summary><span><small>04 / FIELD RECORD</small><strong>A few milestones.</strong></span><span aria-hidden="true">↗</span></summary><ol>{milestones.map(([date,title,note,href])=><li key={title}><span>{date}</span><div><a href={href}>{title} ↗</a><p>{note}</p></div></li>)}</ol></details>
-  </section>;
 }

@@ -17,8 +17,8 @@ export default function SkillKeyboard({ soundEnabled }) {
   return (
     <details className="skill-drawer" id="skills">
       <summary className="skill-drawer-summary">
-        <span><small>FIELD NOTES / 06 CAPABILITIES</small><strong>What I work with</strong></span>
-        <span className="skill-summary-hint">Press a key. Find the evidence. <span aria-hidden="true">↗</span></span>
+        <span><small>SKILLS</small><strong>Toolbox</strong></span>
+        <span className="skill-summary-hint">Explore <span aria-hidden="true">↗</span></span>
       </summary>
       <div className="skill-drawer-body">
         <div className="skill-keyboard" role="group" aria-label="Select a skill">
@@ -33,17 +33,14 @@ export default function SkillKeyboard({ soundEnabled }) {
               </button>
             ))}
           </div>
-          <div className="skill-keyboard-bottom">A tool is only useful if you know what it does.</div>
         </div>
         <article className="skill-evidence" aria-live="polite" aria-atomic="true">
           <span className="skill-evidence-index">CAPABILITY / {String(selected + 1).padStart(2, "0")}</span>
           <h3>{item.title}</h3>
-          <p>{item.detail}</p>
           <p className="skill-tools">{item.tools}</p>
           <a href={item.link}>{item.proof} ↗</a>
         </article>
       </div>
-      <div className="skill-drawer-foot"><span>B.Tech · AI Engineering · Amrita Vishwa Vidyapeetham</span><a href="/work-with-me.html">Recruiter quick view ↗</a></div>
     </details>
   );
 }
