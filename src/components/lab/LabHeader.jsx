@@ -100,7 +100,6 @@ export default function LabHeader({ soundEnabled }) {
             <a className="mobile-only-link compact-only-link" href="#research" onClick={closeMore}>research section</a>
             <a className="mobile-only-link" href="#words" onClick={closeMore}>writing</a>
             <a href="#skills" onClick={() => { closeMore(); const drawer = document.getElementById("skills"); if (drawer) drawer.open = true; }}>skills / evidence ↓</a>
-            <a href="#exhibits" onClick={closeMore}>desk exhibits ↓</a>
             <a href="/research.html" onClick={closeMore}>publications ↗</a>
             <a href="/impact.html" onClick={closeMore}>impact / community ↗</a>
             <a href="/work-with-me.html" onClick={closeMore}>hire / collaborate ↗</a>
