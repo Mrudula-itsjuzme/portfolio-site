@@ -23,7 +23,7 @@ import EssayModal from "./EssayModal";
 import DoodleCanvas from "./DoodleCanvas";
 import PersonalDesk from "./PersonalDesk";
 import SkillKeyboard from "./SkillKeyboard";
-import DeskExhibits from "./DeskExhibits";
+import { ArchisMiniature, GaitMiniature } from "./DeskExhibits";
 import MovableScrap from "./MovableScrap";
 import InteractionDock from "./InteractionDock";
 import GlobalStickyNotes, { makeGlobalNote } from "./GlobalStickyNotes";
@@ -164,6 +164,13 @@ const ARCHIS_BOARD = [
   },
 ];
 
+function ProjectCover({ id }) {
+  if (id === "mocap") return <div className="project-cover cover-mocap"><img src="/project-images/mocap-architecture.png" alt="MoCap capture pipeline" loading="lazy" /></div>;
+  if (id === "archis") return <div className="project-cover cover-archis"><img src="/project-images/archis-hero.svg" alt="Archis workspace concept" loading="lazy" /></div>;
+  if (id === "cyberbio") return <div className="project-cover cover-cyberbio"><svg viewBox="0 0 300 150" aria-hidden="true"><g stroke="#a7c5a4" strokeWidth="1.5" fill="none"><path d="M10 95L48 65 83 85 123 42 163 72 202 30 245 60 290 25"/><path d="M10 115L48 88 83 105 123 73 163 92 202 60 245 82 290 48" opacity=".5"/>{[[48,65],[83,85],[123,42],[163,72],[202,30],[245,60]].map(([x,y])=><circle key={x} cx={x} cy={y} r="6" fill="#172c27"/>)}</g><g fill="#e8c47e" fontSize="11" fontFamily="monospace"><text x="18" y="20">C C O N · SMILES</text><text x="18" y="140">representation / robustness</text></g></svg></div>;
+  return <div className="project-cover cover-realm"><svg viewBox="0 0 300 150" aria-hidden="true"><g fill="none" stroke="#91ab91" opacity=".5"><path d="M-10 112Q60 40 133 95T310 40 M-10 129Q60 57 133 112T310 57 M-10 146Q60 74 133 129T310 74 M-10 95Q60 23 133 78T310 23 M-10 78Q60 6 133 61T310 6"/><circle cx="150" cy="75" r="57"/></g><g transform="translate(150 75)" stroke="#f3e5c1" fill="none"><circle r="42" strokeWidth="1.4"/><circle r="32" strokeDasharray="1 7" strokeWidth="2"/><path d="M0-28 10 10 0 5-10 10Z" fill="#e8c47e" stroke="none" transform="rotate(32)"/><path d="M0 28 10-10 0-5-10-10Z" fill="#99b49b" stroke="none" transform="rotate(32)"/></g><text x="150" y="15" textAnchor="middle" fill="#f3e5c1" fontSize="10" fontFamily="monospace">N</text></svg></div>;
+}
+
 function SectionHead({ kicker, title, accent, sub, id }) {
   const ref = useReveal();
   return (
@@ -208,6 +215,8 @@ function TechnicalProject({ p, index, variant, cards, flow, footnote, repoLabel 
           </a>
         )}
       </div>
+      {variant === "mocap" && <GaitMiniature />}
+      <details className="engineering-details"><summary>Engineering details</summary>
       <div className="archis-technical-proof" aria-label={p.name + " engineering stages"}>
         {cards.map((card, i) => (
           <div key={card.title}>
@@ -225,6 +234,7 @@ function TechnicalProject({ p, index, variant, cards, flow, footnote, repoLabel 
       <table className="fact-table archis-facts"><tbody>{p.facts.map(([k, v]) => (
         <tr key={k}><td>{k}</td><td>{v}</td></tr>
       ))}</tbody></table>
+      </details>
       {footnote && <p className="project-evidence-note">{footnote}</p>}
       <div className="tag-row">{p.tags.map((t) => <span className="tag" key={t}>{t}</span>)}</div>
       <div className="project-edge-doodles" aria-hidden="true"><ArrowDoodle /><Sparkle size={14} /></div>
@@ -304,6 +314,8 @@ function ArchisProject({ p, index }) {
         </div>
       </div>
 
+      <ArchisMiniature />
+      <details className="engineering-details"><summary>Engineering details</summary>
       <div className="archis-technical-proof" aria-label="Archis implemented system">
         <div><small>01 / input</small><strong>Architect-authored 2D plan</strong><span>Existing floor-plan geometry remains the source of truth.</span></div>
         <div><small>02 / model</small><strong>Shared semantic representation</strong><span>Spatial relationships, constraints and linked 2D/3D views.</span></div>
@@ -315,6 +327,7 @@ function ArchisProject({ p, index }) {
       </div>
 
       <table className="fact-table archis-facts"><tbody>{p.facts.map(([k,v]) => <tr key={k}><td>{k}</td><td>{v}</td></tr>)}</tbody></table>
+      </details>
       <div className="tag-row">{p.tags.map((t) => <span className="tag" key={t}>{t}</span>)}</div>
       <div className="project-edge-doodles" aria-hidden="true"><ArrowDoodle /><CoffeeRing /></div>
     </article>
@@ -509,22 +522,9 @@ const [toastMsg, setToastMsg] = useState("");
                 ))}
               </div>
 
-              <div className="hero-proof-paths" aria-label="Quick paths to research, engineering, and resume">
-                <a className="hero-proof-path" href="/research.html">
-                  <span className="hero-proof-index">01 / RESEARCH</span>
-                  <strong>Published in IEEE Access</strong>
-                  <span>First-author work · verified DOI and publications ↗</span>
-                </a>
-                <a className="hero-proof-path" href="#work" onClick={() => playClickSound(soundEnabled)}>
-                  <span className="hero-proof-index">02 / ENGINEERING</span>
-                  <strong>Projects with evidence</strong>
-                  <span>Computer vision · adversarial ML · systems ↓</span>
-                </a>
-                <a className="hero-proof-path" href="/resume.pdf" target="_blank" rel="noreferrer">
-                  <span className="hero-proof-index">03 / RESUME</span>
-                  <strong>Recruiter-ready overview</strong>
-                  <span>Open the PDF ↗</span>
-                </a>
+              <div className="hero-quick-links" aria-label="Quick links">
+                <a href="/research.html">IEEE Access · first author ↗</a>
+                <a href="/resume.pdf" target="_blank" rel="noreferrer">CV ↗</a>
               </div>
 
               <div className="hero-cta">
@@ -578,10 +578,10 @@ const [toastMsg, setToastMsg] = useState("");
 
           <details className="hero-desk-drawer workbench-below-hero">
             <summary className="hero-desk-summary">
-              <span className="hero-desk-label">OPEN WORKBENCH / CURRENTLY BUILDING</span>
+              <span className="hero-desk-label">CURRENTLY BUILDING</span>
               <strong>What’s on my desk <span aria-hidden="true">↗</span></strong>
               <span className="hero-desk-preview">MoCap Studio · Wild Realm · CyberBio · Archis</span>
-              <span className="hero-desk-hint">Open the draggable project scraps ↓</span>
+
             </summary>
             <div
               ref={workboardRef}
@@ -639,16 +639,15 @@ const [toastMsg, setToastMsg] = useState("");
               kicker="things i build"
               title="Selected"
               accent="work"
-              sub="The projects I can explain without pretending they’re more finished than they are."
+
             />
             <div className="project-drawer-grid" aria-label="Explore four engineering projects">
               {featuredProjects.map((project, i) => (
                 <details className="project-drawer" key={project.id}>
                   <summary className="project-drawer-summary">
-                    <span className="project-drawer-index">{String(i + 1).padStart(2, "0")} / CASE FILE</span>
-                    <strong>{project.name}</strong>
-                    <span className="project-drawer-blurb">{project.tagline}</span>
-                    <span className="project-drawer-action">open technical evidence <span aria-hidden="true">↗</span></span>
+                    <ProjectCover id={project.id} />
+                    <span className="project-cover-copy"><strong>{project.name}</strong><span>{project.tagline}</span></span>
+                    <span className="project-cover-arrow" aria-hidden="true">↗</span>
                   </summary>
                   <div className="project-drawer-detail">
                     {i === 0 && <MocapProject p={project} index={1} />}
@@ -923,8 +922,6 @@ const [toastMsg, setToastMsg] = useState("");
               </div>
             </div>
           </section>
-
-          <DeskExhibits />
 
           {/* ---------------- other builds ---------------- */}
           <section className="lab-section other-builds-section" aria-label="other builds">
