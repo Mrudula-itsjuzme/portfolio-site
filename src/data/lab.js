@@ -3,7 +3,7 @@ export const identity = {
   handle: "mrudula.exe",
   roles: ["computer vision", "adversarial ML", "compilers", "software"],
   subtext:
-    "I’m Pedamallu Sai Mrudula, an AI Engineering student at Amrita (2028), first-author IEEE Access researcher, and INIT Club co-founder. I work on computer vision, adversarial ML, compiler optimization, and software that turns experiments into usable tools. Open to funded research and engineering internships.",
+    "AI Engineering at Amrita · IEEE Access first author · INIT Club co-founder. I build research tools, spatial software and products. Open to research and engineering internships.",
   links: {
     github: "https://github.com/Mrudula-itsjuzme",
     linkedin: "https://www.linkedin.com/in/pedamallusaimrudula/",
