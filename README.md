@@ -81,3 +81,5 @@ For verification and search performance, see [SEARCH_VISIBILITY.md](SEARCH_VISIB
 ## Interaction inspiration
 
 The original CSS skill-keyboard index is inspired by [Naresh Khatri’s interactive 3D portfolio](https://github.com/Naresh-Khatri/3d-portfolio) and the explicit skills/evidence structure of [developerFolio](https://github.com/saadpasta/developerFolio). It uses native buttons, a collapsible drawer, original local styling and curated evidence links. No template code, 3D assets, tracking, realtime service or new dependency was imported.
+
+The desk exhibits extend those ideas with original interactive schematic diagrams for Archis and MoCap, a selectable publication shelf, hidden notebook and milestone timeline. The diagrams are educational illustrations, not live project simulations or measured gait data. Sai’s suggested site (https://sai.runs-on.dev/) could not be inspected; no visual claims or code reuse are attributed to it.

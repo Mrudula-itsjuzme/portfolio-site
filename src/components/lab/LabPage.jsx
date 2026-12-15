@@ -23,6 +23,7 @@ import EssayModal from "./EssayModal";
 import DoodleCanvas from "./DoodleCanvas";
 import PersonalDesk from "./PersonalDesk";
 import SkillKeyboard from "./SkillKeyboard";
+import DeskExhibits from "./DeskExhibits";
 import MovableScrap from "./MovableScrap";
 import InteractionDock from "./InteractionDock";
 import GlobalStickyNotes, { makeGlobalNote } from "./GlobalStickyNotes";
@@ -922,6 +923,8 @@ const [toastMsg, setToastMsg] = useState("");
               </div>
             </div>
           </section>
+
+          <DeskExhibits />
 
           {/* ---------------- other builds ---------------- */}
           <section className="lab-section other-builds-section" aria-label="other builds">
