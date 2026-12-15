@@ -15,17 +15,17 @@ export const identity = {
 };
 
 export const currentStatuses = [
-  "quests · core build complete",
-  "mocap · gait validation",
+  "wild realm · v1.2.8",
+  "mocap studio · research release",
   "cyberbio · paused / oracle-ready",
   "cloud / graphrag · integration",
   "forge · LLVM optimization passes",
-  "archis · team build",
+  "archis · architect workflow validation",
   "INIT · Hacktoberfest Hack Day organized",
 ];
 
 export const heroSticky = [
-  "document Quests release + lessons",
+  "Wild Realm: refine the next release",
   "gait validity > pretty skeleton",
   "CyberBio: parked until real oracle compute",
   "write something not for linkedin",
@@ -34,19 +34,19 @@ export const heroSticky = [
 export const currentWorks = [
   {
     id: "now-quests",
-    name: "Quests",
-    status: "core build complete",
-    note: "Built the core mobile-first game and progression systems, including server-authoritative rewards, evidence-backed captures, maps and native integration. Continuing to polish usability and reliability.",
-    next: "next → document outcomes + polish",
+    name: "Wild Realm",
+    status: "v1.2.8 · release refinement",
+    note: "Built a mobile-first exploration platform with evidence-backed captures, server-authoritative rewards, maps, community discovery and a field journal. The documented v1.2.8 release refines the visual system, navigation and account-scoped onboarding.",
+    next: "next → native acceptance + release hardening",
     href: "https://github.com/Mrudula-itsjuzme/quests",
     tone: "butter",
   },
   {
     id: "now-mocap",
-    name: "Motion Capture",
-    status: "validation",
-    note: "The skeleton is not the finish line. I’m tightening repeatability, camera quality gates, gait events, and the parts that decide whether a run is usable.",
-    next: "next → one clean repeatable gait run",
+    name: "MoCap Studio",
+    status: "conditional research acceptance",
+    note: "MoCap Studio is a local-first two-camera gait research application with explicit metric validity, evidence-conditioned exports and Windows/Linux installation. Software acceptance is conditional; prospective gait accuracy remains unestablished.",
+    next: "next → supervised two-camera laboratory validation",
     href: "https://github.com/Mrudula-itsjuzme/Motion-capture",
     tone: "sage",
   },
@@ -71,9 +71,9 @@ export const currentWorks = [
   {
     id: "now-archis",
     name: "Archis",
-    status: "team build",
-    note: "Growing the semantic architecture workspace from a prototype into a multidisciplinary build around intent, constraints, linked 2D/3D, and change impact.",
-    next: "next → make the shared architecture legible to the team",
+    status: "workflow validation",
+    note: "Developing an architect-controlled workspace for semantic design revisions, calibrated plan reconstruction, linked 2D/3D, versioned decisions and CAD handoff. Desktop-first authoring and selective browser review guide the product direction.",
+    next: "next → real architect revision trials + interoperability",
     href: "https://github.com/Mrudula-itsjuzme/Archis",
     tone: "sage",
   },
@@ -145,8 +145,8 @@ export const contributions = [
 export const featuredProjects = [
   {
     id: "mocap",
-    name: "Motion Capture",
-    title: "Distributed Real-Time Markerless Motion Capture",
+    name: "MoCap Studio",
+    title: "Local-First Markerless Gait Research Studio",
     tagline: "Markerless. Two cameras. Real movement.",
     year: "2026",
     github: "https://github.com/Mrudula-itsjuzme/Motion-capture",
@@ -157,32 +157,32 @@ export const featuredProjects = [
     annotations: [
       "tracking movement without markers.",
       "two cameras → one skeleton.",
-      "jitter ↓ 77%",
+      "evidence before export",
     ],
     facts: [
       ["trust model", "metric-specific validity + fail-closed export gating"],
       ["pipeline", "dual-camera 3D + gait features + provenance"],
-      ["testing", "399 passing tests in the current engineering line"],
-      ["next evidence", "external BioCV validation still pending"],
+      ["release", "v1.0.1 · conditional software acceptance"],
+      ["next evidence", "prospective gait accuracy + clinical validity unestablished"],
     ],
     variant: "mocap",
   },
   {
     id: "quests",
-    name: "Quests",
-    title: "HABBIT Quest Engine",
+    name: "Wild Realm",
+    title: "Wild Realm · Real-World Exploration",
     tagline: "Turn real life into a game.",
     year: "2026",
     github: "https://github.com/Mrudula-itsjuzme/quests",
     tags: ["react", "mobile", "gamification"],
     blurb:
-      "A mobile-first exploration platform with native Android/iOS builds, server-authoritative progression, evidence-backed captures, maps, rewards, and public profiles. Core implementation completed; ongoing work focuses on reliability and polish.",
+      "A mobile-first exploration platform where real discoveries become quests, verified captures, XP, rewards and a personal field journal. React and Capacitor clients connect to an Express API, PostgreSQL progression and Supabase authentication.",
     annotations: ["small steps, wilder days", "XP ledger + streaks", "prod mode rejects shortcuts"],
     facts: [
-      ["release", "v1.2.0 · web + native mobile builds"],
+      ["release", "v1.2.8 · documented release"],
       ["progression", "server-authoritative + idempotent rewards"],
-      ["world layer", "maps, GPS capture clusters, profiles, journal"],
-      ["status", "core project completed · usability polish ongoing"],
+      ["world layer", "maps, capture clusters, community, field journal"],
+      ["status", "release refinement · native acceptance ongoing"],
     ],
     variant: "quests",
   },
@@ -215,13 +215,13 @@ export const featuredProjects = [
     demo: "https://archis-xi.vercel.app",
     tags: ["design", "3d", "spatial ai"],
     blurb:
-      "An architecture-software prototype testing whether an architect-authored draft can become a semantic model that exposes constraints, change impact, and eventually intent hypotheses without taking authorship away from the architect.",
+      "An architect-controlled semantic design workspace for revising existing plans without losing their design intent. The prototype supports calibrated plan reconstruction, linked 2D/3D, reviewable changes, deterministic constraints and CAD handoff. Desktop-first authoring is the product direction.",
     annotations: ["from blueprints to real spaces", "intent hypotheses, not facts", "smallest useful change"],
     facts: [
       ["thesis", "intent-preserving transformation, not generation"],
-      ["implemented", "shared semantic model · linked 2D/3D · deterministic variants"],
-      ["impact layer", "constraints + relationships + change requests"],
-      ["research next", "latent intent inference + minimal-change search"],
+      ["implemented", "calibrated reconstruction · linked 2D/3D · versioned edits"],
+      ["handoff", "reviewable changes · SVG/DXF/GLTF exports"],
+      ["next evidence", "architect trials · interoperability · intent validation"],
     ],
     variant: "archis",
   },
@@ -278,7 +278,7 @@ export const researchRows = [
   {
     name: "Intelligent Data Communication Technologies & IoT",
     label: "ACCEPTED · IDCIoT 2027",
-    note: "Research paper accepted for presentation and publication at IDCIoT 2027 (January 21–23, 2027). Acceptance is confirmed; not yet published.",
+    note: "Edge acoustic anomaly detection using ONNX deployment on Raspberry Pi 5, accepted for presentation at IDCIoT 2027 (January 21–23, 2027). Not yet published.",
     metrics: ["accepted September 2026", "conference January 2027", "publication pending"],
   },
   {
@@ -292,10 +292,10 @@ export const researchRows = [
 ];
 
 export const otherBuilds = [
-  { name: "Forge · LLVM compiler optimization toolkit", href: "https://github.com/Mrudula-itsjuzme/forge-llvm" },
+  { name: "Forge v3 · LLVM 18 CPU optimization toolkit", href: "https://github.com/Mrudula-itsjuzme/forge-llvm" },
   { name: "AnswerBubble · paused", href: "https://github.com/Mrudula-itsjuzme/Answer_bubble" },
   { name: "PROMUSE · cross-domain speech emotion research", href: "https://github.com/Mrudula-itsjuzme" },
-  { name: "Sentinel · incident policy simulator", href: "https://github.com/Mrudula-itsjuzme" },
+  { name: "Sentinel · incident policy simulator", href: "https://github.com/Mrudula-itsjuzme/sentinel" },
   { name: "Habbit", href: "https://github.com/Mrudula-itsjuzme/mind" },
 ];
 
@@ -311,12 +311,12 @@ export const researchPapers = [
     title: "Energy Conversion & Management: X",
     detail: "PV Fault Detection using PyramidNet + GRU",
     meta: "96% binary · 91% across 12 fault classes",
-    href: "https://github.com/Mrudula-itsjuzme/solarpanel-fault-detection",
+    href: "https://doi.org/10.1016/j.ecmx.2025.101293",
     tag: "published",
   },
   {
     title: "IDCIoT 2027 — Accepted Paper",
-    detail: "Research paper accepted for presentation and publication at IDCIoT 2027",
+    detail: "Edge acoustic anomaly detection with ONNX and Raspberry Pi 5",
     meta: "accepted September 2026 · conference January 21–23, 2027 · not yet published",
     href: "https://github.com/Mrudula-itsjuzme",
     tag: "accepted",
