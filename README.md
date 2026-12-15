@@ -16,10 +16,10 @@ The current site is a scrapbook/workbench-style React portfolio focused on real 
 
 ## Current featured work
 
-- Motion Capture — dual-camera markerless 3D motion capture and gait analysis
+- MoCap Studio — local-first dual-camera markerless gait research
 - CyberBio — adversarial robustness for materials sequence models
 - Archis — intent-preserving architecture workspace
-- Quests / Wild Realm — mobile-first gamified exploration platform
+- Wild Realm — mobile-first real-world exploration platform (documented v1.2.8)
 
 ## Stack
 
@@ -74,6 +74,6 @@ The original interactive homepage remains intact. Two additional, self-contained
 - `/research.html`: peer-reviewed publications with DOI records, author-role labels, and a separate accepted-but-unpublished section
 - `/work-with-me.html`: quick recruiter overview, evidence links, resume PDF, and contact details
 
-Both are linked from the site header, profile and footer and included in `public/sitemap.xml`. Dedicated project pages are intentionally left for a separate design discussion.
+Both are linked from the site header, profile and footer and included in `public/sitemap.xml`. The public Archis case study is available at `/projects/archis/`; the interactive homepage remains the main project index.
 
 For verification and search performance, see [SEARCH_VISIBILITY.md](SEARCH_VISIBILITY.md). This change does not add analytics tracking or claim access to personal Google Search Console data.
