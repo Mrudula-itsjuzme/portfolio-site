@@ -236,7 +236,7 @@ function MocapProject({ p, index }) {
     { kicker: "reconstruction", title: "Geometry before graphics", detail: "3D triangulation, temporal stability and movement analysis." },
     { kicker: "validation", title: "No confident guesses", detail: "Metric-specific quality gates, provenance and abstention when data cannot support a claim." },
   ]} flow={["camera frames", "3D reconstruction", "quality gates", "gait evidence"]}
-  footnote="Research validation remains ongoing; the displayed test count and engineering claims reflect the documented project state, not an external clinical benchmark." />;
+  footnote="Conditional software acceptance is not clinical validation; prospective gait accuracy remains unestablished." />;
 }
 
 function QuestsProject({ p, index }) {
@@ -578,7 +578,7 @@ const [toastMsg, setToastMsg] = useState("");
             <summary className="hero-desk-summary">
               <span className="hero-desk-label">OPEN WORKBENCH / CURRENTLY BUILDING</span>
               <strong>What’s on my desk <span aria-hidden="true">↗</span></strong>
-              <span className="hero-desk-preview">Motion Capture · CyberBio · Archis · and works in progress</span>
+              <span className="hero-desk-preview">MoCap Studio · Wild Realm · CyberBio · Archis</span>
               <span className="hero-desk-hint">Open the draggable project scraps ↓</span>
             </summary>
             <div
