@@ -7459,3 +7459,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible {outline:2px solid
 [data-theme="night"] .desk-exhibit-kicker{color:#c3cea9}
 @media(max-width:640px){.desk-exhibit-card{grid-template-columns:minmax(0,1fr);gap:9px}.desk-exhibit-card>*{grid-column:1!important;grid-row:auto!important}.desk-exhibit-model{grid-row:2!important}.project-cover-copy{padding:12px}.project-cover-arrow{padding:0 12px}}
 @media(prefers-reduced-motion:reduce){.project-cover img,.desk-mini-room{transition:none}}
+
+.cover-cyberbio{position:relative;background:#172c27}
+.cover-cyberbio img{position:relative;z-index:1;background:#fff}
+.cover-cyberbio img[hidden]{display:none}
+.cover-fallback{position:absolute;inset:0;display:grid;place-items:center;color:#d4e4d5;font:11px var(--mono);letter-spacing:.12em}
