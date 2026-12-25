@@ -15,17 +15,17 @@ export const identity = {
 };
 
 export const currentStatuses = [
-  "wild realm · v1.2.8",
+  "exploration app · release verification",
   "mocap studio · research release",
   "cyberbio · paused / oracle-ready",
   "cloud / graphrag · integration",
-  "forge · LLVM optimization passes",
+  "forge · v3 LLVM research toolkit",
   "archis · architect workflow validation",
   "INIT · Hacktoberfest Hack Day organized",
 ];
 
 export const heroSticky = [
-  "Wild Realm: refine the next release",
+  "Exploration app: verify the release",
   "gait validity > pretty skeleton",
   "CyberBio: parked until real oracle compute",
   "write something not for linkedin",
@@ -78,12 +78,12 @@ export const currentWorks = [
     tone: "sage",
   },
   {
-    id: "now-portfolio",
-    name: "This site",
-    status: "shipped",
-    note: "The portfolio is now a finished working surface: projects, evidence, publications, contributions, writing, movable scraps, doodles, and a recruiter-readable fallback without flattening it into a template.",
-    next: "done → only update when the work itself changes",
-    href: "https://github.com/Mrudula-itsjuzme/portfolio-site",
+    id: "now-forge",
+    name: "Forge",
+    status: "v3 · research toolkit",
+    note: "Three conservative LLVM 18 optimization passes, with 13 documented passing CTest groups and two dependency skips. The benchmark campaign found mixed performance results rather than universal speedups.",
+    next: "next → reproducible release and independent correctness checks",
+    href: "https://github.com/Mrudula-itsjuzme/forge-llvm",
     tone: "paper",
   },
   {
@@ -253,6 +253,28 @@ export const productProjects = [
     variant: "workspace",
     visual: "nodes",
   },
+  {
+    name: "Sticky",
+    category: "03 / DESKTOP + RUST",
+    headline: "Notes that stay out of your way.",
+    href: "https://github.com/Mrudula-itsjuzme/Sticky",
+    note: "A released experimental desktop productivity app with floating notes, an infinite whiteboard, block editing, timers and local backup/restore. Native window behavior varies across Linux compositors.",
+    proofLines: ["Rust + GTK4", "SQLite", "Markdown export", "Linux release"],
+    meta: "v0.1.2 release · experimental",
+    variant: "desktop",
+    visual: "notes",
+  },
+  {
+    name: "CampusCue",
+    category: "04 / FULL-STACK + RAG",
+    headline: "Plan campus events without the spreadsheet maze.",
+    href: "https://github.com/Mrudula-itsjuzme/Genesis-womm",
+    note: "A university event-operations prototype linking scheduling conflicts, approvals, document-grounded answers and student registration. Academic risk checks use mock attendance data; a campus deployment is not claimed.",
+    proofLines: ["Next.js + FastAPI", "PostgreSQL", "RAG + citations", "role-based approval"],
+    meta: "working prototype · institutional integration pending",
+    variant: "workspace",
+    visual: "nodes",
+  },
 ];
 
 
@@ -293,6 +315,8 @@ export const researchRows = [
 
 export const otherBuilds = [
   { name: "Forge v3 · LLVM 18 CPU optimization toolkit", href: "https://github.com/Mrudula-itsjuzme/forge-llvm" },
+  { name: "Razorpay controller · evidence-backed reconciliation", href: "https://github.com/Mrudula-itsjuzme/razor-pay" },
+  { name: "Northlight · D2C analytics prototype", href: "https://github.com/Mrudula-itsjuzme/northlight" },
   { name: "AnswerBubble · paused", href: "https://github.com/Mrudula-itsjuzme/Answer_bubble" },
   { name: "PROMUSE · cross-domain speech emotion research", href: "https://github.com/Mrudula-itsjuzme" },
   { name: "Sentinel · incident policy simulator", href: "https://github.com/Mrudula-itsjuzme/sentinel" },
@@ -609,9 +633,9 @@ export const currentExperiments = [
 ];
 
 export const unfinishedIdeas = [
-  "northlight",
-  "speak134",
-  "semantic workspace",
+  "Northlight · validate one live analytics workflow",
+  "MisSpoke · verify voice sessions",
+  "CampusCue · test with a real club",
   "a poetry archive that annotates itself",
   "markerless mocap on a single phone camera",
 ];
